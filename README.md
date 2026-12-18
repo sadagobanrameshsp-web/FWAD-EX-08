@@ -1,4 +1,3 @@
-<img width="1202" height="905" alt="image" src="https://github.com/user-attachments/assets/ab3b1d39-222f-472f-b17f-7ec0ebe2e9be" />EX-08 Student Slot Schedule using Bootstrap
 
 AIM:
 
